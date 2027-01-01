@@ -1,0 +1,12 @@
+{
+  "name": "klavikist",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "pio test --project-dir firmware --environment native",
+    "spec:lint": "node scripts/spec-lint.mjs",
+    "test:scripts": "node --test \"scripts/**/*.test.mjs\""
+  }
+}

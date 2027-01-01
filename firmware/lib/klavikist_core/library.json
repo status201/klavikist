@@ -1,0 +1,7 @@
+{
+  "name": "klavikist_core",
+  "version": "1.0.0",
+  "description": "Hardware-independent logic of Klavikist. No Arduino dependencies, so it runs in native unit tests.",
+  "frameworks": "*",
+  "platforms": "*"
+}
