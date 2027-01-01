@@ -15,7 +15,8 @@ KeyStep 37: firmware, wiring and build plans.
 | Display | Working prototype |
 | Cabinet | Designed, not built yet |
 | Panel with pots, encoders and switches | Designed, not in the firmware yet |
-| Amplifier and speakers | Designed, not connected yet |
+| Amplifier | Powers up, filters not set yet |
+| Speakers | Designed, not connected yet |
 
 ## Documentation map
 
