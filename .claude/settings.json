@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [{ "type": "command", "command": "node \"$CLAUDE_PROJECT_DIR/scripts/sdd-guard.mjs\" pretool" }]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node \"$CLAUDE_PROJECT_DIR/scripts/sdd-guard.mjs\" stop" },
+          { "type": "command", "command": "node \"$CLAUDE_PROJECT_DIR/scripts/spec-lint.mjs\" hook" }
+        ]
+      }
+    ]
+  }
+}
