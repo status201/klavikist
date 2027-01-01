@@ -8,7 +8,7 @@ import path from 'node:path';
 import { FILE_RULES, checkIndexes, checkRequirementIds } from './lib/lint-rules.mjs';
 import { ROOT, projectFiles, read } from './lib/repository.mjs';
 
-const TEXT_FILE = /(\.(md|cpp|h|ini|json|mjs|yml)|LICENSE)$/;
+const TEXT_FILE = /(\.(c|cpp|h|ini|json|md|mjs|py|toml|txt|yml)|LICENSE)$/;
 
 const context = { exists: (file) => existsSync(path.join(ROOT, file)) };
 const files = projectFiles()

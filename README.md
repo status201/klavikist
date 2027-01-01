@@ -40,4 +40,5 @@ Files whose name ends in `-nl` are in Dutch. Everything else is in English.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The handwriting in the exploded view is the font Architects Daughter, under the
+[SIL Open Font License](tools/exploded-view/fonts/LICENSE).

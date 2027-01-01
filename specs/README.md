@@ -60,6 +60,7 @@ specs/
     add-a-parameter.md               a new knob with a sound behind it
     add-a-screen.md                  a new page on the display
     check-on-hardware.md             what to listen to and look at after a change
+    redraw-the-exploded-view.md      the drawing in the README, after the cabinet changes
   decisions/
     adr-000-spec-driven-development.md
     adr-001-hardware-independent-core.md
