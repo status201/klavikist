@@ -2,5 +2,6 @@
 *.png binary
 *.jpg binary
 *.pdf binary
+*.woff binary
 *.step -diff linguist-generated
 *.dxf -diff linguist-generated

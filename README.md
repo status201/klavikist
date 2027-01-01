@@ -3,6 +3,8 @@
 DIY 8-voice hardware synthesizer in a wooden cabinet, built around a Teensy 4.1 and a
 KeyStep 37: firmware, wiring and build plans.
 
+![Exploded view of the cabinet, with every part pulled out of its place](docs/images/exploded-view.jpg)
+
 ![Screens of the synthesizer](docs/images/screens.png)
 
 ## Status
@@ -38,4 +40,5 @@ Files whose name ends in `-nl` are in Dutch. Everything else is in English.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The handwriting in the exploded view is the font Architects Daughter, under the
+[SIL Open Font License](tools/exploded-view/fonts/LICENSE).

@@ -35,3 +35,14 @@ jobs:
       - run: pip install platformio
       - run: npm test
       - run: pio run --project-dir firmware
+
+  drawing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --requirement tools/exploded-view/requirements.txt ruff
+      - run: ruff check tools/exploded-view
+      - run: python tools/exploded-view/draw.py --output exploded-view.jpg

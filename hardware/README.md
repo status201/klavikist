@@ -12,6 +12,9 @@ all sizes are in millimetres. Part numbers are the same in every file.
 | [assembly-manual-nl.pdf](assembly-manual-nl.pdf) | Assembly in 86 illustrated steps |
 | [cnc/](cnc/) | Files for the machine |
 
+The [exploded view](../docs/images/exploded-view.jpg) is drawn by a script. After a change to
+the cabinet, [redraw it](../specs/recipes/redraw-the-exploded-view.md).
+
 Only the latest version is kept here. Older ones are in the Git history.
 
 ## CNC files
