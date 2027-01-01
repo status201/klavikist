@@ -11,4 +11,5 @@
 - Tests for the logic that doesn't need hardware.
 - Wiring of the prototype.
 - Cabinet, version 15: drawings, assembly manual and CNC files.
+- Exploded view of the cabinet.
 - Specs, decisions and the checks that guard them.
