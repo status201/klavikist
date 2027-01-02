@@ -14,6 +14,11 @@
 - Exploded view of the cabinet, and the script that draws it.
 - Specs, decisions and the checks that guard them.
 
+### Changed
+
+- Assembly manual and drawings: the display with its four encoders is in the pictures. The steps
+  for testing, the 5 V supply, the switches and the speakers match the current design.
+
 ### Fixed
 
 - Assembly manual and drawings: empty the capacitor with a resistor before connecting the

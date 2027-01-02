@@ -12,6 +12,9 @@
    change touches.
 6. Add a line to [CHANGELOG.md](CHANGELOG.md) and open a pull request.
 
+The maintainer may commit documents, simple features and simple bug fixes straight to `main`.
+Steps 2 to 5 still apply.
+
 ## Code
 
 - **SOLID.** A class has one reason to change. It receives what it needs, and depends on the
