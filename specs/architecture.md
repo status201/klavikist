@@ -3,7 +3,7 @@
 ```yaml
 id: architecture
 status: implemented
-version: 1
+version: 2
 related:
   - decisions/adr-001-hardware-independent-core
   - decisions/adr-006-separate-power-supplies
@@ -84,3 +84,7 @@ All devices run on 3.3 V. Never connect 5 V to this bus.
 The KeyStep and the Teensy share one 5 V source; the amplifier has its own
 ([ADR-006](decisions/adr-006-separate-power-supplies.md)). Never power the Teensy from a
 computer and another source at the same time.
+
+The amplifier gets 20 V in this order: power bank, PD trigger, 4 A fuse, switch, capacitor
+(1000 µF), connector J6. Only the plus goes through the fuse and the switch. How to build and
+check it is in [the wiring guide](../docs/wiring.md#power-for-the-amplifier).
